@@ -1,9 +1,9 @@
 import { Router } from 'express';
-import { authRouter } from './auth.routes';
-import { groupRouter } from './group.routes';
-import { matchRouter } from './match.routes';
-import { betRouter } from './bet.routes';
-import { rankingRouter } from './ranking.routes';
+import { authRouter } from '../routes/auth.routes';
+import { groupRouter } from '../routes/group.routes';
+import { matchRouter } from '../routes/match.routes';
+import { betRouter } from '../routes/bet.routes';
+import { rankingRouter } from '../routes/ranking.routes';
 
 export const router = Router();
 
