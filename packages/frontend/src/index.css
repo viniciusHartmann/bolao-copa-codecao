@@ -1,0 +1,43 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #f0f2f5;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.special-card-double {
+  background: linear-gradient(135deg, #f6d365 0%, #fda085 100%);
+  border: 2px solid #f6a623;
+  color: #7d3e00;
+}
+
+.special-card-pass {
+  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+  border: 2px solid #0bb5d8;
+  color: #005a82;
+}
+
+.special-card-follow {
+  background: linear-gradient(135deg, #d299c2 0%, #fef9d7 100%);
+  border: 2px solid #9b59b6;
+  color: #4a0072;
+}
+
+.card-used {
+  opacity: 0.45;
+  filter: grayscale(1);
+  pointer-events: none;
+}
+
+.ranking-me {
+  background: linear-gradient(90deg, rgba(0, 102, 51, 0.08) 0%, transparent 100%);
+  font-weight: 600;
+}
